@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Referat af Ekstraordinær generalforsamling 2026
+title: Referat fra Ekstraordinær generalforsamling 2026
 ---
 
 **Referat**
