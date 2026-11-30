@@ -13,7 +13,7 @@ Bestyrelsen har indkaldt til ekstraordinær generalforsamling med henblik på at
 
 
 
-1. **Valg af dirigent:** SørenPedersen,Volosvej
+1. **Valg af dirigent:** SørenPedersen,Volosvej  
   Referent: Birgitte Svarre, Parosvej
 
 
