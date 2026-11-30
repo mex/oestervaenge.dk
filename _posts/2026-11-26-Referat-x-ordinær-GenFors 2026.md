@@ -3,17 +3,29 @@ layout: post
 title: Referat af Ekstraordinær generalforsamling 2026
 ---
 
-Referat
-Ekstraordinær generalforsamling i grundejerforeningen Østervænge Onsdag d. 18. november 2026 kl 19:00-21.00
-Afholdt i kælderen på Milosvej 13, 2300 København S.
-Bestyrelsen har indkaldt til ekstraordinær generalforsamling med henblik på at træJe beslutning om, hvorvidt Grundejerforeningen Østervænge skal indgå en parkeringsordningsaftale med parkeringsfirmaet CoPark. Derudover behandles et forslag fra Vejudvalget om begrønning af grundejerforeningens veje.
-1. Valgafdirigent:SørenPedersen,Volosvej Referent: Birgitte Svarre, Parosvej
-Til stede: 24 husstande
-Fuldmagter: 7 på papir + 5 digitale (sms)
-2. Bestyrelsensredegørelseforparkeringsordningsaftalen:
+**Referat**
+**Ekstraordinær generalforsamling i grundejerforeningen Østervænge**  
+Onsdag d. 18. november 2026 kl 19:00-21.00. 
+Afholdt i kælderen på Milosvej 13, 2300 København S.  
+
+
+Bestyrelsen har indkaldt til ekstraordinær generalforsamling med henblik på at træJe beslutning om, hvorvidt Grundejerforeningen Østervænge skal indgå en parkeringsordningsaftale med parkeringsfirmaet CoPark. Derudover behandles et forslag fra Vejudvalget om begrønning af grundejerforeningens veje.  
+
+
+
+1. **Valgafdirigent:** SørenPedersen,Volosvej
+  Referent: Birgitte Svarre, Parosvej
+
+
+Til stede: 24 husstande  
+Fuldmagter: 7 på papir + 5 digitale (sms)  
+
+2. **Bestyrelsensredegørelseforparkeringsordningsaftalen:**  
 Alexander fra parkeringsudvalget redegør for forslaget, der er en opfølgning fra sidste GF.
 Fælles drøftelse.
-3. ForslagomindgåelseafprivatparkeringsordningsaftalemedCoParkpå foreningen veje
+
+
+4. ForslagomindgåelseafprivatparkeringsordningsaftalemedCoParkpå foreningen veje
 Afstemning:
 Forslaget som det står i bilag 1
 Der er ikke ændringsforslag
@@ -22,7 +34,7 @@ Undladt at stemme: 4 + 2 fuldmagter
 Næste skridt
 Formoder at det kan iværksættes omkring årsskiftet
 Bestyrelsen udpeger Alexander som kontakt ved bøder mm.
-4. Forslagombegrønningafgrundejerforeningensveje
+5. Forslagombegrønningafgrundejerforeningensveje
 Birgitte redegjorde for på vegne af vejudvalget for: Forslag 1 Fjernelse af asfalt og begrønning kanter Forslag 2 Stort hjørnetræ
 Forslag 3 Forskønnelse sti mellem Milosvej og Kastrupvej Fælles drøftelse.
 Der blev stemt om hver enkelt forslag
