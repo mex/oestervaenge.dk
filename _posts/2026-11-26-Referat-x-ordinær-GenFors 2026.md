@@ -13,7 +13,7 @@ Bestyrelsen har indkaldt til ekstraordinær generalforsamling med henblik på at
 
 
 
-1. **Valg af dirigent:** SørenPedersen,Volosvej  
+1. **Valg af dirigent:** Søren Pedersen,Volosvej  
   Referent: Birgitte Svarre, Parosvej
 
 
@@ -25,16 +25,24 @@ Alexander fra parkeringsudvalget redegør for forslaget, der er en opfølgning f
 Fælles drøftelse.
 
 
-4. ForslagomindgåelseafprivatparkeringsordningsaftalemedCoParkpå foreningen veje
+3. **ForslagomindgåelseafprivatparkeringsordningsaftalemedCoParkpå foreningen veje**
 Afstemning:
 Forslaget som det står i bilag 1
 Der er ikke ændringsforslag
+
+
 For: 21 + 7 fuldmagter – i alt 28 Imod: 1 fuldmagt
 Undladt at stemme: 4 + 2 fuldmagter
+
+
 Næste skridt
 Formoder at det kan iværksættes omkring årsskiftet
+
+
 Bestyrelsen udpeger Alexander som kontakt ved bøder mm.
-5. Forslagombegrønningafgrundejerforeningensveje
+
+
+4. **Forslag om begrønning af grundejerforeningens veje**
 Birgitte redegjorde for på vegne af vejudvalget for: Forslag 1 Fjernelse af asfalt og begrønning kanter Forslag 2 Stort hjørnetræ
 Forslag 3 Forskønnelse sti mellem Milosvej og Kastrupvej Fælles drøftelse.
 Der blev stemt om hver enkelt forslag
