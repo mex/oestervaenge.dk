@@ -34,7 +34,7 @@ Formålet med forslaget er at tage stilling til, om en sådan ordning vil være 
 **Bilag 1**: forslaget, **Bilag 2**: orientering med spørgsmål og svar **Bilag 3**: fuldmagt  
 
 
-**Der skal træffes beslutning om følgende forslag**
+**Der skal træffes beslutning om følgende forslag**  
 Generalforsamlingen godkender, at Grundejerforeningen Østervænge indgår en parkeringsordningsaftale med CoPark på de vilkår, som bestyrelsen har fremlagt på generalforsamlingen.  
 
 
