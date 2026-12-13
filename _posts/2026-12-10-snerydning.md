@@ -60,6 +60,6 @@ Du kan læse mere om reglerne og få tip til snerydning her: Læs om reglerne og
 Venlig hilsen
 
 
-**Københavns Kommune**
+**Københavns Kommune**  
 Klima-, Miljø- og Teknikforvaltningen
     
