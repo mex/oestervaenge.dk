@@ -11,11 +11,9 @@ Klima og Byudvikling
 Njalsgade 13  
 2300 København S  
 
-Orienteringsbrev om snerydning af privat fællesvej
 
-
-Beboer
-Milosvej
+Beboer  
+Milosvej  
 2300 København S  
 
 
